@@ -1,0 +1,25 @@
+# data and weights
+data/
+*.csv
+!reports/*.csv
+weights/
+*.pth
+*.pt
+*.ckpt
+*.npy
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# experiment tracking
+wandb/
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/

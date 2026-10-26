@@ -1,0 +1,12 @@
+torch
+torchvision
+segmentation-models-pytorch
+timm
+albumentations
+opencv-python-headless
+numpy
+pandas
+scikit-learn
+matplotlib
+Pillow
+wandb
